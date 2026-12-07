@@ -119,6 +119,10 @@
           "named": true
         },
         {
+          "type": "special_object",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -252,6 +256,10 @@
           "named": true
         },
         {
+          "type": "special_object",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -353,6 +361,10 @@
         },
         {
           "type": "sexp_comment",
+          "named": true
+        },
+        {
+          "type": "special_object",
           "named": true
         },
         {
@@ -459,6 +471,10 @@
           "named": true
         },
         {
+          "type": "special_object",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -559,6 +575,10 @@
         },
         {
           "type": "sexp_comment",
+          "named": true
+        },
+        {
+          "type": "special_object",
           "named": true
         },
         {
@@ -665,6 +685,10 @@
           "named": true
         },
         {
+          "type": "special_object",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -768,6 +792,10 @@
           "named": true
         },
         {
+          "type": "special_object",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -801,6 +829,11 @@
         }
       ]
     }
+  },
+  {
+    "type": "special_object",
+    "named": true,
+    "fields": {}
   },
   {
     "type": "string",
@@ -883,6 +916,10 @@
         },
         {
           "type": "sexp_comment",
+          "named": true
+        },
+        {
+          "type": "special_object",
           "named": true
         },
         {
@@ -989,6 +1026,10 @@
           "named": true
         },
         {
+          "type": "special_object",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -1089,6 +1130,10 @@
         },
         {
           "type": "sexp_comment",
+          "named": true
+        },
+        {
+          "type": "special_object",
           "named": true
         },
         {
@@ -1195,6 +1240,10 @@
           "named": true
         },
         {
+          "type": "special_object",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -1298,6 +1347,10 @@
           "named": true
         },
         {
+          "type": "special_object",
+          "named": true
+        },
+        {
           "type": "string",
           "named": true
         },
@@ -1398,6 +1451,10 @@
         },
         {
           "type": "sexp_comment",
+          "named": true
+        },
+        {
+          "type": "special_object",
           "named": true
         },
         {
@@ -1542,6 +1599,10 @@
   {
     "type": "keyword",
     "named": true
+  },
+  {
+    "type": "nil",
+    "named": false
   },
   {
     "type": "number",

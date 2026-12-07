@@ -150,6 +150,10 @@
         {
           "type": "SYMBOL",
           "name": "datum_reference"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "special_object"
         }
       ]
     },
@@ -11927,6 +11931,19 @@
           }
         ]
       }
+    },
+    "special_object": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "STRING",
+          "value": "#"
+        },
+        {
+          "type": "STRING",
+          "value": "nil"
+        }
+      ]
     },
     "list": {
       "type": "CHOICE",

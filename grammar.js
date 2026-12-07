@@ -4,7 +4,7 @@ const {
 } = require("./grammar/index");
 
 // The default parser accepts the union of R5RS, R6RS, and R7RS reader syntax,
-// plus Steel Scheme #\u characters and #: keywords.
+// plus Steel Scheme #\u characters and #: keywords, and Guile's #nil.
 // Standard-specific parsers live under dialects/.
 
 module.exports = grammar({
@@ -59,6 +59,7 @@ module.exports = grammar({
       $.unsyntax_splicing,
       $.datum_label,
       $.datum_reference,
+      $.special_object,
     ),
 
     // R6RS line comments include the common R5RS/R7RS form and also stop at
@@ -110,6 +111,7 @@ module.exports = grammar({
       syntax.symbol.r5rs,
     )),
     keyword: _ => token(syntax.keyword.hashColonToken),
+    special_object: _ => syntax.specialObject.guile,
 
     // Dot is list punctuation, not a datum. Vectors keep only $._token.
     list: $ => choice(
